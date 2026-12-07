@@ -1,73 +1,38 @@
 <div align="center">
-<img src="https://rishavanand.github.io/static/images/greetings.gif" align="center" style="width: 100%" />
-</div>  
-  
-
-- ❓ Ask me about anything related to Python,Java and related technologies  
-  
-
-- ⚡ Fun fact: I use tabs over spaces  
-  
-
-<br/>  
-
-
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
-
-
-
-### Frontend  
-<div align="center">  
-<a href="https://getbootstrap.com/docs/3.4/javascript/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap" height="50" /></a>  
-<a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a>  
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>  
-<a href="https://www.chartjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/logo-title.svg" alt="Chart.js" height="50" /></a>  
-<a href="https://www.adobe.com/in/products/xd.html" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/adobexd.png" alt="Adobe XD" height="50" /></a>  
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.gif" />
+    <img alt="Hakkıcan Çakmak — Application Engineer" src="./assets/banner-dark.gif" width="100%" />
+  </picture>
 </div>
 
-</td><td valign="top" width="33%">
+<p align="center">
+  <a href="https://hakkicancakmak.com"><img src="https://img.shields.io/badge/hakkicancakmak.com-111111?style=flat-square" alt="Blog" /></a>
+  <a href="https://www.linkedin.com/in/hakkicancakmak"><img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square" alt="LinkedIn" /></a>
+  <a href="mailto:hakkicancakmak@hotmail.com"><img src="https://img.shields.io/badge/Email-111111?style=flat-square" alt="Email" /></a>
+</p>
 
+<br />
 
+Building reliable backend systems, financial infrastructures, and local-first developer tools. Currently **Application Engineer at [IBTECH](https://www.ibtech.com.tr/)** (QNB Finansbank); previously Software Developer at **QNBpay**, working on core payment APIs and microservices.
 
-### Backend  
-<div align="center">  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
-<a href="https://www.java.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/java-original-wordmark.svg" alt="Java" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://flutter.dev/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/flutterio-icon.svg" alt="Flutter" height="50" /></a>  
-</div>
+---
 
-</td><td valign="top" width="33%">
+#### Currently
 
+- **FinTech & Core Systems** — Designing and maintaining high-reliability banking and payment services in **.NET**, **Java**, and **Docker**.
+- **AI Developer Tooling** — Building persistent local memory and Model Context Protocol (MCP) workflows for coding agents.
 
+---
 
-### Databases 
-<div align="center">  
-<a href="https://firebase.google.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/firebase.png" alt="Firebase" height="50" /></a>  
-<a href="https://www.mongodb.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="50" /></a>  
-<a href="https://redis.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/redis-original-wordmark.svg" alt="Redis" height="50" /></a>  
-<a href="https://graphql.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/graphql.png" alt="GraphQL" height="50" /></a>  
-</div>
+#### Selected Work
 
-</td></tr></table>  
+- **[second-brain-mcp](https://github.com/cancakmk/second-brain-mcp)** — Local-first, Markdown-backed persistent memory MCP server for coding agents with bilingual (TR/EN) SQLite FTS5 search.
+- **[hakkicancakmak.com](https://hakkicancakmak.com)** ([source](https://github.com/cancakmk/my-blog)) — Minimalist personal engineering blog built with React, TypeScript, and static Markdown.
 
-<br/>  
+---
 
+#### Recent Writing
 
-## Connect with me  
-<div align="center">
-<a href="https://github.com/cancakmk" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://linkedin.com/in/hakk%C4%B1can-%C3%A7akmak-a96b33192/" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
-<a href="https://instagram.com/hakkicancakmak" target="_blank">
-<img src=https://img.shields.io/badge/instagram-%23000000.svg?&style=for-the-badge&logo=instagram&logoColor=white alt=instagram style="margin-bottom: 5px;" />
-</a>  
-</div>  
-  
-
-<br/>  
-
+- [Second Brain MCP Nedir?](https://hakkicancakmak.com/blog/second-brain-mcp-nedir)
+- [MCP (Model Context Protocol) Nedir?](https://hakkicancakmak.com/blog/mcp-model-context-protocol-nedir)
